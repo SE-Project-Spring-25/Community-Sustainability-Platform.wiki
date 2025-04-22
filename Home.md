@@ -15,7 +15,7 @@ It uses a **React.js** frontend and **Django REST Framework** backend, with data
 
 ---
 
-## 3. Frontend (React.js)
+## 3. Frontend
 
 The frontend is located in the `frontend/` directory and uses React.js with modular components. It also includes CSS styling and Context API for theme toggling.
 
@@ -29,7 +29,7 @@ The frontend is located in the `frontend/` directory and uses React.js with modu
 
 ---
 
-## 4. Backend (Django + DRF)
+## 4. Backend
 
 The backend is located in the `backend/` directory and uses Django + Django REST Framework to provide secure REST APIs.
 
